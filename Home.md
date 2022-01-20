@@ -42,4 +42,4 @@ private void OnCollisionEnter2D(Collision2D collision)
 }
 ```
 
-Alternatively, your objects might be missing a `Rigidbody2D` component, without which collisions will not occur. Lastly, make sure the collider components do not have the "Is Trigger" property checked on.
+Alternatively, your objects might be missing a `Rigidbody2D` component, without which collisions will not occur. Lastly, make sure the collider components do **not** have the "Is Trigger" property checked on.
