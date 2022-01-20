@@ -1,7 +1,7 @@
 ## FAQs
 
 - [The asteroids are not passing through boundaries](#the-asteroids-are-not-passing-through-boundaries)
-- [The player ship is able to pass through boundaries](#the-player-ship-is-able-to-pass-through-boundaries)
+- [The player ship is moving off screen](#the-player-ship-is-moving-off-screen)
 - [Nothing happens when a bullet hits an asteroid](#nothing-happens-when-a-bullet-hits-an-asteroid)
 - [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
 
@@ -15,9 +15,9 @@ The asteroids should have their layer set to "Asteroid" and the boundaries shoul
 
 ---
 
-### The player ship is able to pass through boundaries
+### The player ship is moving off screen
 
-If your player ship is able to pass through the boundaries, this implies no collision is being detected between those objects, but we do want collision to be enabled. There could be a couple different reasons for this.
+If your player ship is able to move off screen, this implies no collision is being detected between the ship and the boundaries. There could be a couple different reasons for this.
 
 Collision can be enabled/disabled for different layers by changing the collision matrix found in `Edit > Project Settings > Physics 2D`. The player ship should have its layer set to "Player" and the boundaries should be set to "Boundary". Make sure the checkbox for `Player/Boundary` collision is enabled in the collision matrix. It should already be enabled by default.
 
