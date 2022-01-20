@@ -49,4 +49,6 @@ Alternatively, your objects might be missing a `Rigidbody2D` component, without 
 
 ### Error: 'Bullet' does not contain a definition for 'Project' ...
 
-This error implies that you are trying to call the function `Project` that is defined in the `Bullet` class, but it can't find the function. Most likely it is because you have **not** marked the function as `public`. In order to call a function from a different class than where it is declared, the function must be considered public rather than private. This programming mechanism is called "scope" and allows us to control who has and does not have access to certain members of a class. If this is not the problem, it might just be a simple typo between the name of the function where its declared vs the name used when calling it.
+This error implies that you are trying to call the function `Project` that is defined in the `Bullet` class, but it can't find the function. Most likely it is because you have **not** marked the function as `public`. In order to call a function from a different class than where it is declared, the function must be considered public rather than private. This programming mechanism is called "scope" and allows us to control who has and does not have access to certain members of a class.
+
+If this is not the problem, it might just be a simple typo between the name of the function where its declared vs the name used when calling it. Verify the both are exactly the same, case-sensitive.
