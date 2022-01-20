@@ -16,7 +16,7 @@ The asteroids should have their layer set to "Asteroid" and the boundaries shoul
 
 ### Why can my player ship pass through the boundaries?
 
-If your player ship is able to pass through the boundaries, this implies no collision is being detected between those objects, but we want collision to be enabled. There could be a couple different reasons for this.
+If your player ship is able to pass through the boundaries, this implies no collision is being detected between those objects, but we do want collision to be enabled. There could be a couple different reasons for this.
 
 Collision can be enabled/disabled for different layers by changing the collision matrix found in `Edit > Project Settings > Physics 2D`. The player ship should have its layer set to "Player" and the boundaries should be set to "Boundary". Make sure the checkbox for `Player/Boundary` collision is enabled in the collision matrix. It should already be enabled by default.
 
@@ -42,4 +42,4 @@ private void OnCollisionEnter2D(Collision2D collision)
 }
 ```
 
-Alternatively, your objects might be missing a `Rigidbody2D` component, without which collisions will not occur. Lastly, make sure the collider components do **not** have the "Is Trigger" property checked on.
+Alternatively, your objects might be missing a `Rigidbody2D` component, without which collisions will not occur. Make sure the collider components do **not** have the "Is Trigger" property checked on. Lastly, verify the collision matrix in `Edit > Project Settings > Physics 2D` has collision enabled for the `Asteroid/Bullet` layers.
