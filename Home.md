@@ -1,6 +1,6 @@
 ## FAQs
 
-- [Why do my asteroids not pass through the boundaries?](why-do-my-asteroids-not-pass-through-the-boundaries)
+- [Why do my asteroids not pass through the boundaries?](#why-do-my-asteroids-not-pass-through-the-boundaries)
 - [Why does nothing happen when a bullet hits an asteroid?](#why-does-nothing-happen-when-a-bullet-hits-an-asteroid)
 
 ---
