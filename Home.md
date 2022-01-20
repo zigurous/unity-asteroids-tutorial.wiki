@@ -4,6 +4,7 @@
 - [The player ship is moving off screen](#the-player-ship-is-moving-off-screen)
 - [Nothing happens when a bullet hits an asteroid](#nothing-happens-when-a-bullet-hits-an-asteroid)
 - [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
+- [How do I write the "≠" symbol in the code?](#how-do-i-write-the--symbol-in-the-code)
 
 ---
 
@@ -52,3 +53,9 @@ Alternatively, your objects might be missing a `Rigidbody2D` component, without 
 This error implies that you are trying to call the function `Project` that is defined in the `Bullet` class, but it can't find the function. Most likely it is because you have **not** marked the function as `public`. In order to call a function from a different class than where it is declared, the function must be considered public rather than private. This programming mechanism is called "scope" and allows us to control who has and does not have access to certain members of a class.
 
 If this is not the problem, it might just be a simple typo between the name of the function where its declared vs the name used when calling it. Verify both are exactly the same, case-sensitive.
+
+---
+
+### How do I write the "≠" symbol in the code?
+
+In the video I had font ligatures turned on in my editor which displays certain character combinations differently. This is something I've turned off for future videos to prevent confusion for those who aren't familiar with it. The `≠` symbol is actually written as `!=`, which means "not equal".
