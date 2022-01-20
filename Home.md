@@ -9,7 +9,7 @@
 
 If your asteroids are unable to pass through the boundaries, then this most likely means the two are objects are colliding, but we actually want collision to be disabled between these objects. To do this, we set the game objects to be on different physics layers so we can turn off collision between the two layers in the physics settings.
 
-The asteroids should have their layer set to "Asteroid" and the boundaries should be set to "Boundary". After doing this, we can go to `Edit > Project Settings > Physics 2D` and uncheck collision between `Asteroid/Boundary` in the collision matrix.
+The asteroids should have their layer set to "Asteroid" and the boundaries should be set to "Boundary". Make sure to set this on the prefabs if you have them so it applies to all instances of the game object. After doing this, we can go to `Edit > Project Settings > Physics 2D` and uncheck collision between `Asteroid/Boundary` in the collision matrix.
 
 ---
 
