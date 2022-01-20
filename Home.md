@@ -3,7 +3,7 @@
 - [Why do my asteroids not pass through the boundaries?](#why-do-my-asteroids-not-pass-through-the-boundaries)
 - [Why can my player ship pass through the boundaries?](#why-can-my-player-ship-pass-through-the-boundaries)
 - [Why does nothing happen when a bullet hits an asteroid?](#why-does-nothing-happen-when-bullets-hit-asteroids)
-- [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project)
+- [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
 
 ---
 
