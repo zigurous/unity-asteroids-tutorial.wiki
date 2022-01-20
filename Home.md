@@ -3,6 +3,7 @@
 - [Why do my asteroids not pass through the boundaries?](#why-do-my-asteroids-not-pass-through-the-boundaries)
 - [Why can my player ship pass through the boundaries?](#why-can-my-player-ship-pass-through-the-boundaries)
 - [Why does nothing happen when a bullet hits an asteroid?](#why-does-nothing-happen-when-bullets-hit-asteroids)
+- [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project)
 
 ---
 
@@ -43,3 +44,9 @@ private void OnCollisionEnter2D(Collision2D collision)
 ```
 
 Alternatively, your objects might be missing a `Rigidbody2D` component, without which collisions will not occur. Make sure the collider components do **not** have the "Is Trigger" property checked on. Lastly, verify the collision matrix in `Edit > Project Settings > Physics 2D` has collision enabled for the `Asteroid/Bullet` layers.
+
+---
+
+### Error: 'Bullet' does not contain a definition for 'Project' ...
+
+This error implies that you are trying to call the function `Project` that is defined in the `Bullet` class, but it can't find the function. Most likely it is because you have **not** marked the function as `public`. In order to call a function from a different class than where it is declared, the function must be considered public rather than private. This programming mechanism is called "scope" and allows us to control who has and does not have access to certain members of a class. If this is not the problem, it might just be a simple typo between the name of the function where its declared vs the name used when calling it.
