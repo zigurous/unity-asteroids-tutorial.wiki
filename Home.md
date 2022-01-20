@@ -20,7 +20,7 @@ If your player ship is able to pass through the boundaries, this implies no coll
 
 Collision can be enabled/disabled for different layers by changing the collision matrix found in `Edit > Project Settings > Physics 2D`. The player ship should have its layer set to "Player" and the boundaries should be set to "Boundary". Make sure the checkbox for `Player/Boundary` collision is enabled in the collision matrix. It should already be enabled by default.
 
-Another possible cause could be that either the boundaries or the player ship's collider has the "Is Trigger" property checked on. Any object that is set to be a trigger will detect collisions with other objects but won't affect the actual physics simulation. We want the objects in this game to not be triggers.
+Another possible cause could be that either the boundaries or the player ship's collider has the "Is Trigger" property checked on. Any object that is set to be a trigger will detect collisions with other objects but won't affect the actual physics simulation. We want the objects in this game to **not** be triggers.
 
 If you are still having problem with collision, make sure your player ship has a `Rigidbody2D` component attached to it. For collision to work between any two objects, at least one of them must be a rigidbody.
 
