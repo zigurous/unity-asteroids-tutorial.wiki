@@ -1,13 +1,13 @@
 ## FAQs
 
-- [Why do my asteroids not pass through the boundaries?](#why-do-my-asteroids-not-pass-through-the-boundaries)
-- [Why can my player ship pass through the boundaries?](#why-can-my-player-ship-pass-through-the-boundaries)
-- [Why does nothing happen when a bullet hits an asteroid?](#why-does-nothing-happen-when-bullets-hit-asteroids)
+- [The asteroids are not passing through boundaries](#the-asteroids-are-not-passing-through-boundaries)
+- [The player ship is able to pass through boundaries](#the-player-ship-is-able-to-pass-through-boundaries)
+- [Nothing happens when a bullet hits an asteroid](#nothing-happens-when-a-bullet-hits-an-asteroid)
 - [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
 
 ---
 
-### Why do my asteroids not pass through the boundaries?
+### The asteroids are not passing through boundaries
 
 If your asteroids are unable to pass through the boundaries, then this most likely means the two are objects are colliding, but we actually want collision to be disabled between these objects. To do this, we set the game objects to be on different physics layers so we can turn off collision between the two layers in the physics settings.
 
@@ -15,7 +15,7 @@ The asteroids should have their layer set to "Asteroid" and the boundaries shoul
 
 ---
 
-### Why can my player ship pass through the boundaries?
+### The player ship is able to pass through boundaries
 
 If your player ship is able to pass through the boundaries, this implies no collision is being detected between those objects, but we do want collision to be enabled. There could be a couple different reasons for this.
 
@@ -27,7 +27,7 @@ If you are still having problem with collision, make sure your player ship has a
 
 ---
 
-### Why does nothing happen when bullets hit asteroids?
+### Nothing happens when a bullet hits an asteroid
 
 In the `Asteroid.cs` script, the code is checking when the asteroid collides with a bullet by comparing the tag of the incoming object. If nothing is happening when a bullet collides with an asteroid, it might be that you have forgotten to set the tag of your bullet prefab to "Bullet", or there could simply be a mistake in the name or spelling.
 
