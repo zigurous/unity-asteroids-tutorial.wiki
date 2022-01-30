@@ -1,3 +1,9 @@
+## Links
+
+- [YouTube Video](https://youtu.be/cIeWhztKyAg)
+- [Source Code](https://github.com/zigurous/unity-asteroids-tutorial)
+- [Discord](https://discord.gg/DdYyWVb)
+
 ## FAQs
 
 - [The asteroids are not passing through boundaries](#the-asteroids-are-not-passing-through-boundaries)
