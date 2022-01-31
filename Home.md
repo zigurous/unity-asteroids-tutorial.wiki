@@ -1,6 +1,6 @@
 ## Links
 
-- [YouTube Video](https://youtu.be/cIeWhztKyAg)
+- [Tutorial Video](https://youtu.be/cIeWhztKyAg)
 - [Source Code](https://github.com/zigurous/unity-asteroids-tutorial)
 - [Discord](https://discord.gg/DdYyWVb)
 
