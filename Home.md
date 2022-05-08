@@ -9,6 +9,7 @@
 - [The asteroids are not passing through boundaries](#the-asteroids-are-not-passing-through-boundaries)
 - [The player ship is moving off screen](#the-player-ship-is-moving-off-screen)
 - [Nothing happens when a bullet hits an asteroid](#nothing-happens-when-a-bullet-hits-an-asteroid)
+- [How can I customize the movement feel?](#how-can-i-customize-the-movement-feel)
 - [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
 - [How do I write the "≠" symbol in the code?](#how-do-i-write-the--symbol-in-the-code)
 
@@ -51,6 +52,22 @@ private void OnCollisionEnter2D(Collision2D collision)
 ```
 
 Alternatively, your objects might be missing a `Rigidbody2D` component, without which collisions will not occur. Make sure the collider components do **not** have the "Is Trigger" property checked on. Lastly, verify the collision matrix in `Edit > Project Settings > Physics 2D` has collision enabled for the `Asteroid/Bullet` layers.
+
+---
+
+### How can I customize the movement feel?
+
+Since we are using rigidbodies for this game, the movement feel can be fully customized to your preference. I chose to make the game feel "floaty" as I thought that was appropriate for space, but others might want the game to feel more "snappy".
+
+By changing properties on the rigidbodies, as well as the player script, you can customize the feel of the game. For example, the `Linear Drag` property on the `Rigidbody2D` component changes how quickly the object comes to a stop. A higher value will make the object come to a stop quicker, making the game feel more "snappy". Same thing for the `Angular Drag` property in regards to rotation.
+
+The `Mass` property can also be changed. A heavier object requires more input to move the object. After changing some of the rigidbody properties, you may need to change the speed variables on the Player script to compensate. Try the following values to make the game more "snappy".
+
+- Mass: 1
+- Linear Drag: 100
+- Angular Drag: 100
+- Thrust Speed: 200
+- Rotation speed: 15
 
 ---
 
