@@ -9,7 +9,7 @@
 - [The asteroids are not passing through boundaries](#the-asteroids-are-not-passing-through-boundaries)
 - [The player ship is moving off screen](#the-player-ship-is-moving-off-screen)
 - [Nothing happens when a bullet hits an asteroid](#nothing-happens-when-a-bullet-hits-an-asteroid)
-- [How can I customize the movement feel?](#how-can-i-customize-the-movement-feel)
+- [How can I customize the movement _feel_?](#how-can-i-customize-the-movement-feel)
 - [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
 - [How do I write the "≠" symbol in the code?](#how-do-i-write-the--symbol-in-the-code)
 
@@ -55,9 +55,9 @@ Alternatively, your objects might be missing a `Rigidbody2D` component, without 
 
 ---
 
-### How can I customize the movement feel?
+### How can I customize the movement _feel_?
 
-Since we are using rigidbodies for this game, the movement feel can be fully customized to your preference. I chose to make the game feel "floaty" as I thought that was appropriate for space, but others might want the game to feel more "snappy".
+Since we are using rigidbodies for this game, the movement _feel_ can be fully customized to your preference. I chose to make the game feel "floaty" as I thought that was appropriate for space, but others might want the game to feel more "snappy".
 
 By changing properties on the rigidbodies, as well as the player script, you can customize the feel of the game. For example, the `Linear Drag` property on the `Rigidbody2D` component changes how quickly the object comes to a stop. A higher value will make the object come to a stop quicker, making the game feel more "snappy". Same thing for the `Angular Drag` property in regards to rotation.
 
