@@ -60,7 +60,7 @@ Alternatively, your objects might be missing a `Rigidbody2D` component, without 
 
 Source code: https://github.com/zigurous/unity-asteroids-tutorial/blob/wrapping/Assets/Scripts/Player.cs
 
-The simplest way to achieve this is to check the position of the player and move them to the opposite side if they are beyond the bounds of the screen. Before jumping into the code, we simply need to delete or disable the "Boundary" game objects in our scene since we no longer care about those.
+The simplest way to achieve this is to check the position of the player and move them to the opposite side if they are beyond the bounds of the screen. Before jumping into the code, we simply need to delete or disable the "Boundary" game objects in our scene otherwise the player won't be able to move past the screen bounds to trigger the wrapping.
 
 First, we need to determine what the world-space coordinates are for the edge of the screen. In the `Player.cs` script we can add a new variable to keep track of these bounds.
 ```csharp
