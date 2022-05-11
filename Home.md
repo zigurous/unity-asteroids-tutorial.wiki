@@ -9,6 +9,7 @@
 - [The asteroids are not passing through boundaries](#the-asteroids-are-not-passing-through-boundaries)
 - [The player ship is moving off screen](#the-player-ship-is-moving-off-screen)
 - [Nothing happens when a bullet hits an asteroid](#nothing-happens-when-a-bullet-hits-an-asteroid)
+- [How can I make the player wrap to the other side of the screen?](#how-can-i-make-the-player-wrap-to-the-other-side-of-the-screen)
 - [How can I customize the movement _feel_?](#how-can-i-customize-the-movement-feel)
 - [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
 - [How do I write the "≠" symbol in the code?](#how-do-i-write-the--symbol-in-the-code)
@@ -52,6 +53,49 @@ private void OnCollisionEnter2D(Collision2D collision)
 ```
 
 Alternatively, your objects might be missing a `Rigidbody2D` component, without which collisions will not occur. Make sure the collider components do **not** have the "Is Trigger" property checked on. Lastly, verify the collision matrix in `Edit > Project Settings > Physics 2D` has collision enabled for the `Asteroid/Bullet` layers.
+
+---
+
+### How can I make the player wrap to the other side of the screen?
+
+Source code: https://github.com/zigurous/unity-asteroids-tutorial/blob/wrapping/Assets/Scripts/Player.cs
+
+The simplest way to achieve this is to check the position of the player and move them to the opposite side if they are beyond the bounds of the screen.
+
+First, we need to determine what the world-space coordinates are for the edge of the screen. In the `Player.cs` script we can add a new variable to keep track of these bounds.
+```csharp
+private Bounds screenBounds;
+```
+
+Then, in the `Awake` function we can convert the screen-space coordinates to world-space coordinates and encapsulate those points in the bounds. We encapsulate two points: one for the top-left corner (min) and one for the bottom-right corner (max).
+```csharp
+private void Awake()
+{
+    //...
+
+    screenBounds = new Bounds();
+    screenBounds.Encapsulate(Camera.main.ScreenToWorldPoint(Vector3.zero));
+    screenBounds.Encapsulate(Camera.main.ScreenToWorldPoint(new Vector3(Screen.width, Screen.height, 0f)));
+}
+```
+
+Lastly, in the `FixedUpdate` function we check the position of the player to see if they are beyond the bounds and if so we change the position to the opposite side. We offset each screen bounds point by half a unit (0.5) because the position of the player is in the center of the object, so this ensures the player is entirely off the screen before wrapping to the other side.
+```csharp
+private void FixedUpdate()
+{
+    //...
+
+    if (rigidbody.position.x > screenBounds.max.x + 0.5f) {
+        rigidbody.position = new Vector2(screenBounds.min.x - 0.5f, rigidbody.position.y);
+    } else if (rigidbody.position.x < screenBounds.min.x - 0.5f) {
+        rigidbody.position = new Vector2(screenBounds.max.x + 0.5f, rigidbody.position.y);
+    } else if (rigidbody.position.y > screenBounds.max.y + 0.5f) {
+        rigidbody.position = new Vector2(rigidbody.position.x, screenBounds.min.y - 0.5f);
+    } else if (rigidbody.position.y < screenBounds.min.y - 0.5f) {
+        rigidbody.position = new Vector2(rigidbody.position.x, screenBounds.max.y + 0.5f);
+    }
+}
+```
 
 ---
 
