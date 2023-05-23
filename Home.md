@@ -6,6 +6,7 @@
 
 ## FAQs
 
+- [Is the source project free to use anywhere?](#is-the-source-project-free-to-use-anywhere)
 - [The asteroids are not passing through boundaries](#the-asteroids-are-not-passing-through-boundaries)
 - [The player ship is moving off screen](#the-player-ship-is-moving-off-screen)
 - [Nothing happens when a bullet hits an asteroid](#nothing-happens-when-a-bullet-hits-an-asteroid)
@@ -13,6 +14,12 @@
 - [How can I customize the movement _feel_?](#how-can-i-customize-the-movement-feel)
 - [Error: 'Bullet' does not contain a definition for 'Project' ...](#error-bullet-does-not-contain-a-definition-for-project-)
 - [How do I write the "≠" symbol in the code?](#how-do-i-write-the--symbol-in-the-code)
+
+---
+
+### Is the source project free to use anywhere?
+
+Yes, you are free to use the source project of any of my tutorials for any purpose. However, keep in mind there still may be copyright and/or trademark laws that apply to the original material since most of the games I create for my tutorials are not original works by me. I make my tutorials for educational purposes only, but you are responsible for how you use the materials.
 
 ---
 
