@@ -39,7 +39,7 @@ Collision can be enabled/disabled for different layers by changing the collision
 
 Another possible cause could be that either the boundaries or the player ship's collider has the "Is Trigger" property checked on. Any object that is set to be a trigger will detect collisions with other objects but won't affect the actual physics simulation. We want the objects in this game to **not** be triggers.
 
-If you are still having problem with collision, make sure your player ship has a `Rigidbody2D` component attached to it. For collision to work between any two objects, at least one of them must be a rigidbody.
+If you are still having problem with collision, make sure your player ship has a `Rigidbody2D` component attached to it. For collision to work between any two objects, at least one of them must have a rigidbody.
 
 ---
 
