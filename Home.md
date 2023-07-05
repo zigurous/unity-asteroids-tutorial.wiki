@@ -65,8 +65,6 @@ Alternatively, your objects might be missing a `Rigidbody2D` component, without 
 
 ### How can I make the player wrap to the other side of the screen?
 
-Source code: https://github.com/zigurous/unity-asteroids-tutorial/blob/wrapping/Assets/Scripts/Player.cs
-
 The simplest way to achieve this is to check the position of the player and move them to the opposite side if they are beyond the bounds of the screen. Before jumping into the code, we simply need to delete or disable the "Boundary" game objects in our scene otherwise the player won't be able to move past the screen bounds to trigger the wrapping.
 
 First, we need to determine what the world-space coordinates are for the edge of the screen. In the `Player.cs` script we can add a new variable to keep track of these bounds.
@@ -94,11 +92,14 @@ private void FixedUpdate()
 
     if (rigidbody.position.x > screenBounds.max.x + 0.5f) {
         rigidbody.position = new Vector2(screenBounds.min.x - 0.5f, rigidbody.position.y);
-    } else if (rigidbody.position.x < screenBounds.min.x - 0.5f) {
+    }
+    else if (rigidbody.position.x < screenBounds.min.x - 0.5f) {
         rigidbody.position = new Vector2(screenBounds.max.x + 0.5f, rigidbody.position.y);
-    } else if (rigidbody.position.y > screenBounds.max.y + 0.5f) {
+    }
+    else if (rigidbody.position.y > screenBounds.max.y + 0.5f) {
         rigidbody.position = new Vector2(rigidbody.position.x, screenBounds.min.y - 0.5f);
-    } else if (rigidbody.position.y < screenBounds.min.y - 0.5f) {
+    }
+    else if (rigidbody.position.y < screenBounds.min.y - 0.5f) {
         rigidbody.position = new Vector2(rigidbody.position.x, screenBounds.max.y + 0.5f);
     }
 }
@@ -126,7 +127,7 @@ The `Mass` property can also be changed. A heavier object requires more input to
 
 ### Error: 'Bullet' does not contain a definition for 'Project' ...
 
-This error implies that you are trying to call the function `Project` that is defined in the `Bullet` class, but it can't find the function. Most likely it is because you have **not** marked the function as `public`. In order to call a function from a different class than where it is declared, the function must be considered public rather than private. This programming mechanism is called "scope" and allows us to control who has and does not have access to certain members of a class.
+This error implies that you are trying to call the function `Project` that is defined in the `Bullet` class, but it can't find the function. Most likely it is because you have **not** marked the function as `public`. In order to call a function from a different class than where it is declared, the function must be considered public rather than private.
 
 If this is not the problem, it might just be a simple typo between the name of the function where its declared vs the name used when calling it. Verify both are exactly the same, case-sensitive.
 
